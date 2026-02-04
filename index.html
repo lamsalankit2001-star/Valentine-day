@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine 💘</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  background: linear-gradient(135deg, #ff4e50, #f9d423);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: white;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.box {
+  background: rgba(0,0,0,0.25);
+  padding: 30px;
+  border-radius: 20px;
+}
+button {
+  font-size: 20px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+#yes {
+  background: #00ff99;
+}
+#no {
+  background: #ff4444;
+  position: absolute;
+}
+</style>
+</head>
+
+<body>
+<div class="box">
+  <h1>Anusha 💖</h1>
+  <h2>Will you be my Valentine? 🥹🌹</h2>
+  <br>
+  <button id="yes" onclick="yesClick()">YES 💘</button>
+  <button id="no" onmouseover="moveNo()">NO 😜</button>
+</div>
+
+<script>
+function yesClick() {
+  document.body.innerHTML =
+    "<h1>YAY!!! 😍💍</h1><p>Now you’re stuck with me forever ❤️</p>";
+}
+function moveNo() {
+  document.getElementById("no").style.left =
+    Math.random() * 80 + "vw";
+  document.getElementById("no").style.top =
+    Math.random() * 80 + "vh";
+}
+</script>
+</body>
+</html>
